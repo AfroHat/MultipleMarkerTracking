@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: MyImageLibrary
+  m_EditorClassIdentifier: 
+  m_GuidLow: 5041617415718079967
+  m_GuidHigh: 2695963731782705336
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 5686814045065512350
+      m_GuidHigh: 16650295150387178121
+    m_SerializedTextureGuid:
+      m_GuidLow: 15950684724232428466
+      m_GuidHigh: 2692984637648749113
+    m_Size: {x: 0.2, y: 0.2}
+    m_SpecifySize: 1
+    m_Name: Player2
+    m_Texture: {fileID: 2800000, guid: 101f9bb2373fdd5c3942a38842675f25, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5286745157320051525
+      m_GuidHigh: 6796848363539101097
+    m_SerializedTextureGuid:
+      m_GuidLow: 7633592638781563124
+      m_GuidHigh: 16331920258604509913
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: Player1
+    m_Texture: {fileID: 2800000, guid: 7a9ca0f4f80f69efd9aa20eaf1a2a6e2, type: 3}
